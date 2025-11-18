@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نظام التصميم - RTL</title>
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/main.css">
+  
+  <!-- RTL Stylesheet -->
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+  
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">انتقل إلى المحتوى الرئيسي</a>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="#" class="navbar-brand">شعار العلامة</a>
+    <button class="navbar-toggle" aria-label="تبديل التنقل">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="navbar-nav">
+      <li class="nav-item"><a href="#" class="nav-link active">الرئيسية</a></li>
+      <li class="nav-item"><a href="#" class="nav-link">الميزات</a></li>
+      <li class="nav-item"><a href="#" class="nav-link">الأسعار</a></li>
+      <li class="nav-item"><a href="#" class="nav-link">اتصل بنا</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="section bg-gradient-primary" id="main-content">
+    <div class="container">
+      <div class="row align-center">
+        <div class="col-12 col-md-6">
+          <h1>نظام تصميم حديث</h1>
+          <p class="font-lg">إطار عمل CSS شامل مع لوحة ألوان فيروزية/زرقاء، لمسات برتقالية، ودعم كامل للغة العربية.</p>
+          <div class="btn-group">
+            <a href="#" class="btn btn-cta">ابدأ الآن</a>
+            <a href="#" class="btn btn-outline-accent">اعرف المزيد</a>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <img src="https://via.placeholder.com/600x400" alt="صورة رئيسية" class="img-fluid img-rounded" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <h2 class="text-center mb-xl">الميزات الرئيسية</h2>
+      <div class="row gap-lg">
+        <div class="col-12 col-md-4">
+          <div class="card card-primary">
+            <div class="card-body">
+              <h3 class="card-title">تصميم متجاوب</h3>
+              <p class="card-text">تخطيط متجاوب بالكامل يتكيف بسلاسة مع أجهزة سطح المكتب والأجهزة اللوحية والهواتف المحمولة.</p>
+              <a href="#" class="btn btn-primary btn-sm">استكشف</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card card-accent">
+            <div class="card-body">
+              <h3 class="card-title">دعم RTL</h3>
+              <p class="card-text">دعم كامل للغات التي تكتب من اليمين إلى اليسار مع ملف تنسيق مخصص.</p>
+              <a href="#" class="btn btn-accent btn-sm">استكشف</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card card-secondary">
+            <div class="card-body">
+              <h3 class="card-title">إمكانية الوصول</h3>
+              <p class="card-text">مصمم مع وضع إمكانية الوصول في الاعتبار، بما في ذلك التنقل بلوحة المفاتيح ودعم قارئ الشاشة.</p>
+              <a href="#" class="btn btn-secondary btn-sm">استكشف</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form Section -->
+  <section class="section">
+    <div class="container container-md">
+      <h2 class="text-center mb-xl">نموذج الاتصال</h2>
+      <form>
+        <div class="form-group">
+          <label for="name" class="form-label">الاسم الكامل</label>
+          <input type="text" id="name" class="form-control" placeholder="أدخل اسمك">
+        </div>
+        <div class="form-group">
+          <label for="email" class="form-label">البريد الإلكتروني</label>
+          <input type="email" id="email" class="form-control" placeholder="your@email.com">
+          <small class="form-text">لن نشارك بريدك الإلكتروني مع أي شخص آخر.</small>
+        </div>
+        <div class="form-group">
+          <label for="message" class="form-label">الرسالة</label>
+          <textarea id="message" class="form-control" placeholder="رسالتك هنا..."></textarea>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="newsletter" class="form-check-input">
+          <label for="newsletter" class="form-check-label">الاشتراك في النشرة الإخبارية</label>
+        </div>
+        <div class="form-group">
+          <label class="toggle-switch">
+            <input type="checkbox" class="toggle-switch-input">
+            <span class="toggle-switch-slider"></span>
+            <span class="toggle-switch-label">تمكين الإشعارات</span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-cta btn-block">إرسال النموذج</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Accordion Section -->
+  <section class="section bg-tertiary">
+    <div class="container container-md">
+      <h2 class="text-center mb-xl">الأسئلة الشائعة</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" aria-expanded="false">
+              ما هو نظام التصميم هذا؟
+            </button>
+          </h3>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              هذا نظام تصميم CSS شامل يتميز بلوحة ألوان أساسية فيروزية/زرقاء مع لمسات برتقالية، ودعم كامل لـ RTL، وأنماط تصميم متجاوبة حديثة.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" aria-expanded="false">
+              كيف أقوم بتمكين وضع RTL؟
+            </button>
+          </h3>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              ببساطة أضف سمة dir="rtl" إلى علامة HTML الخاصة بك وقم بتضمين ملف rtl.css بعد main.css.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" aria-expanded="false">
+              هل هو متاح للجميع؟
+            </button>
+          </h3>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              نعم! يتضمن النظام حالات التركيز المناسبة وسمات ARIA ودعم التنقل بلوحة المفاتيح ويحترم تفضيلات المستخدم للحركة المخففة.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Buttons Showcase -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center mb-xl">أنماط الأزرار</h2>
+      <div class="d-flex flex-wrap justify-center gap-md">
+        <button class="btn btn-primary">زر أساسي</button>
+        <button class="btn btn-accent">زر مميز</button>
+        <button class="btn btn-secondary">زر ثانوي</button>
+        <button class="btn btn-outline-primary">زر محدد أساسي</button>
+        <button class="btn btn-outline-accent">زر محدد مميز</button>
+        <button class="btn btn-cta">زر الإجراء</button>
+      </div>
+      <div class="d-flex flex-wrap justify-center gap-md mt-lg">
+        <button class="btn btn-primary btn-sm">زر صغير</button>
+        <button class="btn btn-accent">زر عادي</button>
+        <button class="btn btn-secondary btn-lg">زر كبير</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Grid with Lazy Loading -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <h2 class="text-center mb-xl">معرض الصور</h2>
+      <div class="row gap-md">
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="صورة المعرض 1" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="صورة المعرض 2" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="صورة المعرض 3" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="صورة المعرض 4" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="صورة المعرض 5" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="صورة المعرض 6" class="img-fluid img-rounded" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="section bg-dark">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-4">
+          <h4>حول</h4>
+          <p>إطار عمل CSS حديث ومتاح ومتجاوب مع دعم شامل لـ RTL.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h4>روابط سريعة</h4>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white">الرئيسية</a></li>
+            <li><a href="#" class="text-white">الميزات</a></li>
+            <li><a href="#" class="text-white">التوثيق</a></li>
+            <li><a href="#" class="text-white">الدعم</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h4>تواصل معنا</h4>
+          <p>تابعنا على وسائل التواصل الاجتماعي للحصول على التحديثات والأخبار.</p>
+        </div>
+      </div>
+      <div class="text-center mt-xl">
+        <p class="text-muted">&copy; 2024 نظام التصميم. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation toggle
+    document.querySelector('.navbar-toggle').addEventListener('click', function() {
+      document.querySelector('.navbar-nav').classList.toggle('active');
+    });
+
+    // Accordion functionality
+    document.querySelectorAll('.accordion-button').forEach(button => {
+      button.addEventListener('click', function() {
+        const expanded = this.getAttribute('aria-expanded') === 'true';
+        
+        // Close all accordions
+        document.querySelectorAll('.accordion-button').forEach(btn => {
+          btn.setAttribute('aria-expanded', 'false');
+          btn.nextElementSibling.style.display = 'none';
+        });
+        
+        // Toggle current accordion
+        if (!expanded) {
+          this.setAttribute('aria-expanded', 'true');
+          this.nextElementSibling.style.display = 'block';
+        }
+      });
+    });
+
+    // Lazy loading images
+    if ('IntersectionObserver' in window) {
+      const imageObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const img = entry.target;
+            img.classList.add('loaded');
+            observer.unobserve(img);
+          }
+        });
+      });
+
+      document.querySelectorAll('img[loading="lazy"]').forEach(img => {
+        imageObserver.observe(img);
+      });
+    }
+  </script>
+</body>
+</html>

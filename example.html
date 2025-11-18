@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style System Demo - LTR</title>
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/main.css">
+  
+  <!-- Uncomment to enable RTL -->
+  <!-- <link rel="stylesheet" href="assets/css/rtl.css"> -->
+</head>
+<body>
+  
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="#" class="navbar-brand">Brand Logo</a>
+    <button class="navbar-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="navbar-nav">
+      <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Features</a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Pricing</a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="section bg-gradient-primary" id="main-content">
+    <div class="container">
+      <div class="row align-center">
+        <div class="col-12 col-md-6">
+          <h1>Modern Design System</h1>
+          <p class="font-lg">A comprehensive CSS framework with turquoise/blue palette, orange accents, and full RTL support.</p>
+          <div class="btn-group">
+            <a href="#" class="btn btn-cta">Get Started</a>
+            <a href="#" class="btn btn-outline-accent">Learn More</a>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <img src="https://via.placeholder.com/600x400" alt="Hero image" class="img-fluid img-rounded" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <h2 class="text-center mb-xl">Key Features</h2>
+      <div class="row gap-lg">
+        <div class="col-12 col-md-4">
+          <div class="card card-primary">
+            <div class="card-body">
+              <h3 class="card-title">Responsive Design</h3>
+              <p class="card-text">Fully responsive layout that adapts seamlessly to desktop, tablet, and mobile devices.</p>
+              <a href="#" class="btn btn-primary btn-sm">Explore</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card card-accent">
+            <div class="card-body">
+              <h3 class="card-title">RTL Support</h3>
+              <p class="card-text">Complete right-to-left language support with dedicated RTL stylesheet.</p>
+              <a href="#" class="btn btn-accent btn-sm">Explore</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card card-secondary">
+            <div class="card-body">
+              <h3 class="card-title">Accessible</h3>
+              <p class="card-text">Built with accessibility in mind, including keyboard navigation and screen reader support.</p>
+              <a href="#" class="btn btn-secondary btn-sm">Explore</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form Section -->
+  <section class="section">
+    <div class="container container-md">
+      <h2 class="text-center mb-xl">Contact Form</h2>
+      <form>
+        <div class="form-group">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="text" id="name" class="form-control" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" id="email" class="form-control" placeholder="your@email.com">
+          <small class="form-text">We'll never share your email with anyone else.</small>
+        </div>
+        <div class="form-group">
+          <label for="message" class="form-label">Message</label>
+          <textarea id="message" class="form-control" placeholder="Your message here..."></textarea>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="newsletter" class="form-check-input">
+          <label for="newsletter" class="form-check-label">Subscribe to newsletter</label>
+        </div>
+        <div class="form-group">
+          <label class="toggle-switch">
+            <input type="checkbox" class="toggle-switch-input">
+            <span class="toggle-switch-slider"></span>
+            <span class="toggle-switch-label">Enable notifications</span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-cta btn-block">Submit Form</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Accordion Section -->
+  <section class="section bg-tertiary">
+    <div class="container container-md">
+      <h2 class="text-center mb-xl">Frequently Asked Questions</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" aria-expanded="false">
+              What is this design system?
+            </button>
+          </h3>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              This is a comprehensive CSS design system featuring a turquoise/blue base palette with orange accents, complete RTL support, and modern responsive design patterns.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" aria-expanded="false">
+              How do I enable RTL mode?
+            </button>
+          </h3>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              Simply add the dir="rtl" attribute to your HTML tag and include the rtl.css stylesheet after main.css.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" aria-expanded="false">
+              Is it accessible?
+            </button>
+          </h3>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              Yes! The system includes proper focus states, ARIA attributes, keyboard navigation support, and respects user preferences for reduced motion.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Buttons Showcase -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center mb-xl">Button Styles</h2>
+      <div class="d-flex flex-wrap justify-center gap-md">
+        <button class="btn btn-primary">Primary Button</button>
+        <button class="btn btn-accent">Accent Button</button>
+        <button class="btn btn-secondary">Secondary Button</button>
+        <button class="btn btn-outline-primary">Outline Primary</button>
+        <button class="btn btn-outline-accent">Outline Accent</button>
+        <button class="btn btn-cta">CTA Button</button>
+      </div>
+      <div class="d-flex flex-wrap justify-center gap-md mt-lg">
+        <button class="btn btn-primary btn-sm">Small Button</button>
+        <button class="btn btn-accent">Regular Button</button>
+        <button class="btn btn-secondary btn-lg">Large Button</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Grid with Lazy Loading -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <h2 class="text-center mb-xl">Image Gallery</h2>
+      <div class="row gap-md">
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="Gallery image 1" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="Gallery image 2" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="Gallery image 3" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="Gallery image 4" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="Gallery image 5" class="img-fluid img-rounded" loading="lazy">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <img src="https://via.placeholder.com/400x300" alt="Gallery image 6" class="img-fluid img-rounded" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="section bg-dark">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-4">
+          <h4>About</h4>
+          <p>A modern, accessible, and responsive CSS framework with comprehensive RTL support.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h4>Quick Links</h4>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white">Home</a></li>
+            <li><a href="#" class="text-white">Features</a></li>
+            <li><a href="#" class="text-white">Documentation</a></li>
+            <li><a href="#" class="text-white">Support</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h4>Connect</h4>
+          <p>Follow us on social media for updates and news.</p>
+        </div>
+      </div>
+      <div class="text-center mt-xl">
+        <p class="text-muted">&copy; 2024 Design System. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation toggle
+    document.querySelector('.navbar-toggle').addEventListener('click', function() {
+      document.querySelector('.navbar-nav').classList.toggle('active');
+    });
+
+    // Accordion functionality
+    document.querySelectorAll('.accordion-button').forEach(button => {
+      button.addEventListener('click', function() {
+        const expanded = this.getAttribute('aria-expanded') === 'true';
+        
+        // Close all accordions
+        document.querySelectorAll('.accordion-button').forEach(btn => {
+          btn.setAttribute('aria-expanded', 'false');
+          btn.nextElementSibling.style.display = 'none';
+        });
+        
+        // Toggle current accordion
+        if (!expanded) {
+          this.setAttribute('aria-expanded', 'true');
+          this.nextElementSibling.style.display = 'block';
+        }
+      });
+    });
+
+    // Lazy loading images
+    if ('IntersectionObserver' in window) {
+      const imageObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const img = entry.target;
+            img.classList.add('loaded');
+            observer.unobserve(img);
+          }
+        });
+      });
+
+      document.querySelectorAll('img[loading="lazy"]').forEach(img => {
+        imageObserver.observe(img);
+      });
+    }
+  </script>
+</body>
+</html>
