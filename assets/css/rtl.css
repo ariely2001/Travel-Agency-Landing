@@ -1,0 +1,341 @@
+/* ============================================
+   RTL (Right-to-Left) Layout Overrides
+   ============================================ */
+
+/* Apply RTL direction to the entire document */
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+/* ============================================
+   Base Typography Alignment
+   ============================================ */
+
+[dir="rtl"] body {
+  text-align: right;
+  direction: rtl;
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
+[dir="rtl"] h6,
+[dir="rtl"] p {
+  text-align: right;
+}
+
+/* ============================================
+   Lists
+   ============================================ */
+
+[dir="rtl"] ul,
+[dir="rtl"] ol {
+  padding-left: 0;
+  padding-right: var(--spacing-xl);
+}
+
+[dir="rtl"] .list-unstyled {
+  padding-right: 0;
+}
+
+/* ============================================
+   Layout & Container
+   ============================================ */
+
+[dir="rtl"] .container,
+[dir="rtl"] .container-fluid {
+  padding-left: var(--spacing-md);
+  padding-right: var(--spacing-md);
+}
+
+/* ============================================
+   Grid System - RTL
+   ============================================ */
+
+[dir="rtl"] .row {
+  margin-left: calc(var(--spacing-md) * -1);
+  margin-right: calc(var(--spacing-md) * -1);
+}
+
+[dir="rtl"] .col {
+  padding-left: var(--spacing-md);
+  padding-right: var(--spacing-md);
+}
+
+/* ============================================
+   Flexbox Utilities - RTL
+   ============================================ */
+
+[dir="rtl"] .flex-row {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .justify-start {
+  justify-content: flex-end;
+}
+
+[dir="rtl"] .justify-end {
+  justify-content: flex-start;
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+/* ============================================
+   Spacing Utilities - RTL
+   ============================================ */
+
+[dir="rtl"] .ml-0 { margin-left: auto; margin-right: 0; }
+[dir="rtl"] .mr-0 { margin-right: auto; margin-left: 0; }
+
+[dir="rtl"] .ml-xs { margin-left: auto; margin-right: var(--spacing-xs); }
+[dir="rtl"] .mr-xs { margin-right: auto; margin-left: var(--spacing-xs); }
+
+[dir="rtl"] .ml-sm { margin-left: auto; margin-right: var(--spacing-sm); }
+[dir="rtl"] .mr-sm { margin-right: auto; margin-left: var(--spacing-sm); }
+
+[dir="rtl"] .ml-md { margin-left: auto; margin-right: var(--spacing-md); }
+[dir="rtl"] .mr-md { margin-right: auto; margin-left: var(--spacing-md); }
+
+[dir="rtl"] .ml-lg { margin-left: auto; margin-right: var(--spacing-lg); }
+[dir="rtl"] .mr-lg { margin-right: auto; margin-left: var(--spacing-lg); }
+
+[dir="rtl"] .ml-xl { margin-left: auto; margin-right: var(--spacing-xl); }
+[dir="rtl"] .mr-xl { margin-right: auto; margin-left: var(--spacing-xl); }
+
+[dir="rtl"] .pl-xs { padding-left: auto; padding-right: var(--spacing-xs); }
+[dir="rtl"] .pr-xs { padding-right: auto; padding-left: var(--spacing-xs); }
+
+[dir="rtl"] .pl-sm { padding-left: auto; padding-right: var(--spacing-sm); }
+[dir="rtl"] .pr-sm { padding-right: auto; padding-left: var(--spacing-sm); }
+
+[dir="rtl"] .pl-md { padding-left: auto; padding-right: var(--spacing-md); }
+[dir="rtl"] .pr-md { padding-right: auto; padding-left: var(--spacing-md); }
+
+[dir="rtl"] .pl-lg { padding-left: auto; padding-right: var(--spacing-lg); }
+[dir="rtl"] .pr-lg { padding-right: auto; padding-left: var(--spacing-lg); }
+
+[dir="rtl"] .pl-xl { padding-left: auto; padding-right: var(--spacing-xl); }
+[dir="rtl"] .pr-xl { padding-right: auto; padding-left: var(--spacing-xl); }
+
+/* ============================================
+   Buttons - RTL
+   ============================================ */
+
+[dir="rtl"] .btn {
+  text-align: center;
+}
+
+[dir="rtl"] .btn-group {
+  flex-direction: row-reverse;
+}
+
+/* ============================================
+   Form Elements - RTL
+   ============================================ */
+
+[dir="rtl"] .form-label {
+  text-align: right;
+}
+
+[dir="rtl"] .form-control {
+  text-align: right;
+  direction: rtl;
+}
+
+[dir="rtl"] select.form-control {
+  background-position: left 0.75rem center;
+  padding-left: 2.25rem;
+  padding-right: 0.75rem;
+}
+
+[dir="rtl"] .form-check {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .form-check-input {
+  margin-right: 0;
+  margin-left: var(--spacing-sm);
+}
+
+[dir="rtl"] .form-text,
+[dir="rtl"] .form-error {
+  text-align: right;
+}
+
+/* ============================================
+   Navigation - RTL
+   ============================================ */
+
+[dir="rtl"] .navbar {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .navbar-nav {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-link {
+  text-align: right;
+}
+
+[dir="rtl"] .navbar-toggle {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* ============================================
+   Accordions - RTL
+   ============================================ */
+
+[dir="rtl"] .accordion-button {
+  text-align: right;
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .accordion-button::after {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir="rtl"] .accordion-body {
+  text-align: right;
+}
+
+/* ============================================
+   Toggle Switches - RTL
+   ============================================ */
+
+[dir="rtl"] .toggle-switch {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .toggle-switch-slider::before {
+  left: auto;
+  right: 3px;
+}
+
+[dir="rtl"] .toggle-switch-input:checked + .toggle-switch-slider::before {
+  transform: translateX(-24px);
+}
+
+/* ============================================
+   Cards - RTL
+   ============================================ */
+
+[dir="rtl"] .card-header,
+[dir="rtl"] .card-body,
+[dir="rtl"] .card-footer {
+  text-align: right;
+}
+
+[dir="rtl"] .card-title {
+  text-align: right;
+}
+
+[dir="rtl"] .card-text {
+  text-align: right;
+}
+
+/* ============================================
+   Responsive - Tablet RTL
+   ============================================ */
+
+@media (max-width: 1024px) {
+  [dir="rtl"] .container {
+    padding-left: var(--spacing-lg);
+    padding-right: var(--spacing-lg);
+  }
+}
+
+/* ============================================
+   Responsive - Mobile RTL
+   ============================================ */
+
+@media (max-width: 768px) {
+  [dir="rtl"] .container {
+    padding-left: var(--spacing-md);
+    padding-right: var(--spacing-md);
+  }
+
+  [dir="rtl"] .row {
+    margin-left: calc(var(--spacing-sm) * -1);
+    margin-right: calc(var(--spacing-sm) * -1);
+  }
+
+  [dir="rtl"] .col {
+    padding-left: var(--spacing-sm);
+    padding-right: var(--spacing-sm);
+  }
+
+  [dir="rtl"] .navbar-nav {
+    left: auto;
+    right: 0;
+  }
+
+  [dir="rtl"] .navbar-toggle {
+    margin-left: 0;
+  }
+}
+
+/* ============================================
+   Common RTL Transform Adjustments
+   ============================================ */
+
+[dir="rtl"] .card:hover {
+  transform: translateY(-4px);
+}
+
+[dir="rtl"] .btn-accent:hover,
+[dir="rtl"] .btn-cta:hover {
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   Icons and Pseudo-elements (if used)
+   ============================================ */
+
+[dir="rtl"] [class*="icon-"]::before {
+  margin-left: var(--spacing-sm);
+  margin-right: 0;
+}
+
+[dir="rtl"] [class*="icon-"]::after {
+  margin-right: var(--spacing-sm);
+  margin-left: 0;
+}
+
+/* ============================================
+   Border Radius for RTL contexts
+   ============================================ */
+
+[dir="rtl"] .border-left {
+  border-left: none;
+  border-right: 1px solid var(--color-gray-200);
+}
+
+[dir="rtl"] .border-right {
+  border-right: none;
+  border-left: 1px solid var(--color-gray-200);
+}
+
+/* ============================================
+   Accessibility - RTL
+   ============================================ */
+
+[dir="rtl"] .skip-link {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .sr-only {
+  text-align: right;
+}
