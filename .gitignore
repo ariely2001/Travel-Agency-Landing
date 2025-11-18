@@ -1,0 +1,42 @@
+# WordPress
+/wp-admin/
+/wp-content/plugins/
+/wp-content/uploads/
+/wp-includes/
+wp-config.php
+wp-settings.php
+
+# Logs
+*.log
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE/Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+dist/
+build/
+
+# Package manager
+package-lock.json
+yarn.lock
+
+# Composer
+vendor/
+composer.lock
+
+# IDE
+.cache/
