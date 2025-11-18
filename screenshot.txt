@@ -1,0 +1,6 @@
+# Screenshot placeholder
+
+This would normally be a 1200x900 PNG screenshot of the theme.
+
+For this implementation, you can create a screenshot.png file (1200x900 pixels)
+showing the theme's landing page with the various forms in action.

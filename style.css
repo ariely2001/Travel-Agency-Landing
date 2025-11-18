@@ -1,0 +1,120 @@
+/*
+Theme Name: Webhook Forms Theme
+Description: A WordPress theme with webhook form integration
+Version: 1.0
+Author: Webhook Forms Team
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Form Styles */
+.form-container {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #007cba;
+}
+
+.btn {
+    background-color: #007cba;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background-color: #005a87;
+}
+
+/* Feedback Messages */
+.form-feedback {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    display: none;
+}
+
+.form-feedback.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.form-feedback.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.form-feedback.show {
+    display: block;
+}
+
+/* Landing Page Layout */
+.landing-section {
+    margin: 40px 0;
+}
+
+.search-form {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.flight-finder {
+    background: #e9ecef;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.hotel-tour-filters {
+    background: #fff3cd;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.contact-form {
+    background: #d1ecf1;
+    padding: 30px;
+    border-radius: 8px;
+}
