@@ -1,0 +1,58 @@
+/*
+Travel Agency Landing Theme - RTL Stylesheet
+*/
+
+/* RTL Adjustments */
+.rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+.rtl .header-inner {
+    flex-direction: row-reverse;
+}
+
+.rtl .site-branding {
+    flex-direction: row-reverse;
+}
+
+.rtl .primary-menu {
+    flex-direction: row-reverse;
+}
+
+.rtl .hero-buttons {
+    flex-direction: row-reverse;
+}
+
+.rtl .footer-menu {
+    flex-direction: row-reverse;
+}
+
+.rtl .contact-content {
+    grid-template-columns: 1fr 1fr;
+    direction: rtl;
+}
+
+.rtl .destinations-grid,
+.rtl .services-grid {
+    direction: rtl;
+}
+
+/* Mobile RTL adjustments */
+@media screen and (max-width: 768px) {
+    .rtl .header-inner {
+        flex-direction: column;
+    }
+    
+    .rtl .primary-menu {
+        flex-direction: column;
+    }
+    
+    .rtl .footer-menu {
+        flex-direction: column;
+    }
+    
+    .rtl .contact-content {
+        grid-template-columns: 1fr;
+    }
+}
